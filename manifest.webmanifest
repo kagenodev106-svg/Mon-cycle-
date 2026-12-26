@@ -1,7 +1,7 @@
 {
-  "name": "Mon cycle",
-  "short_name": "Mon cycle",
-  "description": "Suivi du cycle menstruel, privé et hors ligne",
+  "name": "Asuna",
+  "short_name": "Asuna",
+  "description": "Application bien-être privée et hors ligne",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
